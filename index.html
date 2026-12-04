@@ -118,7 +118,7 @@ const $=s=>document.querySelector(s);
 function h(t,a={},...k){const e=document.createElement(t);for(const x in a){if(x==="class")e.className=a[x];else if(x.startsWith("on"))e.addEventListener(x.slice(2),a[x]);else if(a[x]!==false)e.setAttribute(x,a[x]===true?"":a[x])}k.flat().forEach(c=>{if(c!=null&&c!==false)e.append(c instanceof Node?c:document.createTextNode(c))});return e}
 function toast(m){document.querySelector(".toast")?.remove();const t=h("div",{class:"toast"},m);document.body.append(t);clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),2500)}
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-const CFG={SUPABASE_URL:"https://sygezwawadgmevwuubsz.supabase.co",SUPABASE_KEY:"sb_publishable_tX4agtCa4YoahrYHwjsT5g_7lsmmGvX};
+const CFG={SUPABASE_URL:"",SUPABASE_KEY:""}; /* <- preencha aqui (veja o passo a passo) */
 const REMOTE=!!(CFG.SUPABASE_URL&&CFG.SUPABASE_KEY);
 const HD={apikey:CFG.SUPABASE_KEY,"Content-Type":"application/json"};
 if(!CFG.SUPABASE_KEY.startsWith("sb_"))HD.Authorization="Bearer "+CFG.SUPABASE_KEY;
